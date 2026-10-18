@@ -15,6 +15,7 @@ summon item ~ ~ ~ {Tags:["42.tag.summon","42.tag.portal.new_spawn"],Item:{id:"mi
     "!minecraft:max_damage":{},\
     "minecraft:damage_resistant":{types:"#minecraft:is_fire"},\
     "minecraft:tool":{rules:[],can_destroy_blocks_in_creative:false},\
+    "minecraft:attribute_modifiers":[{type:"minecraft:attack_speed",id:"42:portal/portal_gun",slot:"mainhand",operation:"add_multiplied_total",amount:1024d,display:{type:"hidden"}}],\
     "minecraft:can_place_on":[{blocks:"#42:portal/portal_surface"}],\
     "minecraft:tooltip_display":{hidden_components:["minecraft:enchantments"]}\
     }}}

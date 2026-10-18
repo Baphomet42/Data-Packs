@@ -558,6 +558,9 @@ For datapack testing purposes only. Everything is experimental and may not be up
 # Changelog
 
 + Dev branch
+    + **Portal**
+        + Huge performance enhancements
+            + MSPT dropped by over 50% for the most complex levels
     + **42endergrief**
         + New module datapack to prevent endermen from picking up blocks
     + **42pvphead**

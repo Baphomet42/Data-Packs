@@ -1,2 +1,2 @@
-execute as @e[tag=42.tag.portal.id,tag=42.tag.portal.elevator.end] at @s run fill ~-2 ~ ~-2 ~2 ~2 ~2 air replace barrier
-execute as @e[tag=42.tag.portal.id,tag=42.tag.portal.elevator.end] at @s run fill ~-2 ~3 ~-2 ~2 ~3 ~2 air replace smooth_quartz_stairs
+execute as @e[tag=42.tag.portal.elevator.end,predicate=42:portal/match_id] at @s run fill ~-2 ~ ~-2 ~2 ~2 ~2 air replace barrier
+execute as @e[tag=42.tag.portal.elevator.end,predicate=42:portal/match_id] at @s run fill ~-2 ~3 ~-2 ~2 ~3 ~2 air replace smooth_quartz_stairs

@@ -1,8 +1,6 @@
-function 42:portal/tag_id
+function 42:portal/match_id
 
 scoreboard players operation #42.var.portal.dummy 42.obj.portal.temp = @s 42.obj.portal.time
-execute as @e[tag=42.tag.portal.id,tag=42.tag.portal.laser.beam] if score @s 42.obj.portal.time > #42.var.portal.dummy 42.obj.portal.temp at @s run function 42:portal/laser/beam/fizzle
+execute as @e[tag=42.tag.portal.laser.beam,predicate=42:portal/match_id] if score @s 42.obj.portal.time > #42.var.portal.dummy 42.obj.portal.temp at @s run function 42:portal/laser/beam/fizzle
 
 tag @s add 42.tag.portal.laser.beam.end
-
-tag @e remove 42.tag.portal.id

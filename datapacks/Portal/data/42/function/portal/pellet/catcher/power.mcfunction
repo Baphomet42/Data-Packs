@@ -1,7 +1,6 @@
 playsound block.beacon.activate block @a ~ ~ ~ 3 2
 particle flash{color:[1,1,1,1]}
-function 42:portal/tag_id
-data merge entity @e[tag=42.tag.portal.id,tag=42.tag.portal.pellet.catcher.glass,limit=1,sort=nearest] {block_state:"minecraft:orange_stained_glass"}
-tag @e remove 42.tag.portal.id
+function 42:portal/match_id
+data merge entity @e[tag=42.tag.portal.pellet.catcher.glass,limit=1,sort=nearest,predicate=42:portal/match_id] {block_state:"minecraft:orange_stained_glass"}
 tag @s add 42.tag.portal.pellet.catcher.on
 function 42:portal/power

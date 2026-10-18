@@ -15,22 +15,12 @@
       "entity": "this",
       "scores": {
         "42.obj.xltt.id": {
-          "min": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#42.var.xltt.match_id"
-            },
-            "score": "42.obj.xltt.id"
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#42.var.xltt.match_id"
           },
-          "max": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#42.var.xltt.match_id"
-            },
-            "score": "42.obj.xltt.id"
-          }
+          "score": "42.obj.xltt.id"
         }
       }
     }

@@ -14,9 +14,8 @@ execute if score @s 42.obj.portal.time matches 320.. run return 0
 execute at @s unless block ^ ^ ^.5 #42:portal/portal_bullet_pass run return 0
 execute at @s as @e[tag=42.tag.portal.cube.weighted,dx=0] positioned ~-1 ~-1 ~-1 if entity @s[dx=0] run return 0
 
-function 42:portal/tag_id
-execute unless entity @e[tag=42.tag.portal.id,tag=42.tag.portal.laser.emitter,tag=42.tag.portal.emitter.on] run return run tag @e remove 42.tag.portal.id
-tag @e remove 42.tag.portal.id
+function 42:portal/match_id
+execute unless entity @e[tag=42.tag.portal.laser.emitter,tag=42.tag.portal.emitter.on,predicate=42:portal/match_id] run return 0
 
 execute at @s run function 42:portal/laser/beam/spawn_node
 execute at @s run tp @s ^ ^ ^.5

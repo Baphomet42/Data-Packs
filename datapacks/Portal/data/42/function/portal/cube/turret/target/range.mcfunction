@@ -3,7 +3,7 @@ tag @e remove 42.tag.portal.turret.laser_find
 summon marker ~ ~ ~ {Tags:["42.tag.summon","42.tag.portal.turret.laser","42.tag.portal.bullet_pass"]}
 summon marker ~ ~ ~ {Tags:["42.tag.summon","42.tag.portal.turret.laser_find"]}
 execute as @e[tag=42.tag.portal.turret.target_current,limit=1,sort=nearest] at @s anchored eyes rotated 0 0 positioned ^ ^-.25 ^ run tp @e[tag=42.tag.portal.turret.laser_find] ^ ^ ^
-execute at @e[tag=42.tag.portal.turret.eye,tag=42.tag.portal.id] positioned ^ ^1 ^.25 facing entity @e[tag=42.tag.portal.turret.laser_find,limit=1,sort=nearest] feet run tp @e[tag=42.tag.portal.turret.laser] ~ ~ ~ ~ ~
+execute at @e[tag=42.tag.portal.turret.eye,predicate=42:portal/match_id] positioned ^ ^1 ^.25 facing entity @e[tag=42.tag.portal.turret.laser_find,limit=1,sort=nearest] feet run tp @e[tag=42.tag.portal.turret.laser] ~ ~ ~ ~ ~
 kill @e[tag=42.tag.portal.turret.laser_find]
 execute store result score @s 42.obj.portal.xrot2 run data get entity @e[tag=42.tag.portal.turret.laser,limit=1] Rotation[0] 1000
 execute store result score @s 42.obj.portal.yrot2 run data get entity @e[tag=42.tag.portal.turret.laser,limit=1] Rotation[1] 1000

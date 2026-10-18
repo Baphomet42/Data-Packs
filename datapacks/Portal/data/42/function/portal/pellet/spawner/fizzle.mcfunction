@@ -1,3 +1,2 @@
-function 42:portal/tag_id
-kill @e[tag=42.tag.portal.pellet.spawner.group,tag=42.tag.portal.id]
-tag @e remove 42.tag.portal.id
+function 42:portal/match_id
+kill @e[tag=42.tag.portal.pellet.spawner.group,predicate=42:portal/match_id]

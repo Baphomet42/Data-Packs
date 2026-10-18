@@ -15,6 +15,6 @@ execute if score #42.var.portal.dummy 42.obj.portal.var.x matches ..-1 if score 
 execute if score #42.var.portal.dummy 42.obj.portal.var.x matches 0 run tag @s add 42.tag.portal.temp1
 playsound minecraft:entity.iron_golem.attack block @a ~ ~ ~ 1 .25
 
-execute if entity @s[tag=42.tag.portal.temp1] as @e[tag=42.tag.portal.id,tag=42.tag.portal.elevator.main,tag=42.tag.portal.elevator.tp] run function 42:portal/elevator/tp/tp_all
-execute if entity @s[tag=42.tag.portal.temp1] as @e[tag=42.tag.portal.id,tag=42.tag.portal.elevator.main] run function 42:portal/elevator/move/stop
+execute if entity @s[tag=42.tag.portal.temp1] as @e[tag=42.tag.portal.elevator.main,tag=42.tag.portal.elevator.tp,predicate=42:portal/match_id] run function 42:portal/elevator/tp/tp_all
+execute if entity @s[tag=42.tag.portal.temp1] as @e[tag=42.tag.portal.elevator.main,predicate=42:portal/match_id] run function 42:portal/elevator/move/stop
 tag @s remove 42.tag.portal.temp1

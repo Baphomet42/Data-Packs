@@ -19,5 +19,5 @@ execute if entity @s[tag=42.tag.portal.gel_effect.orange,scores={42.obj.portal.o
 tag @s[tag=42.tag.portal.gel_effect.blue.test] remove 42.tag.portal.gel_effect.blue.test
 tag @s[tag=42.tag.portal.gel_effect.orange.test] remove 42.tag.portal.gel_effect.orange.test
 
-execute if entity @s[tag=42.tag.portal.cancel_air_drag,predicate=42:on_ground,tag=!42.tag.portal.gel_effect.blue,tag=!42.tag.portal.gel_effect.orange] run function 42:portal/generic/cancel_air_drag_remove
+execute if entity @s[tag=42.tag.portal.cancel_air_drag,tag=!42.tag.portal.gel_effect.blue,tag=!42.tag.portal.gel_effect.orange,predicate=42:on_ground] run function 42:portal/generic/cancel_air_drag_remove
 execute if entity @s[type=player,tag=42.tag.portal.cancel_air_drag,tag=!42.tag.portal.gel_effect.blue,tag=!42.tag.portal.gel_effect.orange,nbt={abilities:{flying:true}}] run function 42:portal/generic/cancel_air_drag_remove
