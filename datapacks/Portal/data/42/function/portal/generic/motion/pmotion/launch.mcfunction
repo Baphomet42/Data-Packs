@@ -1,6 +1,6 @@
 execute unless items entity @s armor.body * run item replace entity @s armor.body with \
     poisonous_potato[!food,!consumable,max_stack_size=1,\
-    equippable={slot:"body",equip_sound:"minecraft:intentionally_empty",dispensable:false,swappable:false,damage_on_hurt:false,equip_on_interact:false},\
+    equippable={slot:"body",dispensable:false,swappable:false,damage_on_hurt:false,equip_on_interact:false},\
     enchantments={"minecraft:binding_curse":1,"minecraft:vanishing_curse":1},\
     item_name="Long Fall Boots",item_model="minecraft:netherite_boots",\
     custom_data={42data:{datapack:{},delete_after_ench:true}}]

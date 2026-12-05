@@ -15,13 +15,13 @@
                 "italic": true
             }
         ],
-        "min_format": 97,
-        "max_format": 97
+        "min_format": 104,
+        "max_format": 104
 	},
 	"overlays": {
 		"entries": [
-			{"directory": "xltt", "min_format": 65, "max_format": 999},
-			{"directory": "portal", "min_format": 65, "max_format": 999}
+			{"directory": "xltt", "min_format": 65, "max_format": 9999},
+			{"directory": "portal", "min_format": 65, "max_format": 9999}
 		]
 	}
 }

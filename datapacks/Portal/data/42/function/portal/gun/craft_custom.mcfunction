@@ -2,7 +2,7 @@ tag @e remove 42.tag.portal.new_spawn
 summon item ~ ~ ~ {Tags:["42.tag.summon","42.tag.portal.new_spawn"],Item:{id:"minecraft:poisonous_potato",components:{\
     "!minecraft:food": {},\
     "minecraft:max_stack_size": 1,\
-    "minecraft:consumable":{consume_seconds:2000000000,has_consume_particles:false,sound:"intentionally_empty",animation:"bow"},\
+    "minecraft:consumable":{consume_seconds:2000000000,has_consume_particles:false,animation:"bow"},\
     "minecraft:use_effects":{can_sprint:true,speed_multiplier:1f},\
     "minecraft:piercing_weapon":{deals_knockback:false},\
     "minecraft:enchantments":{"42:portal/portal_gun":1},\

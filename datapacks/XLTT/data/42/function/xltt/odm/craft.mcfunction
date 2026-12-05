@@ -1,7 +1,7 @@
 give @s poisonous_potato[\
     !food,\
     max_stack_size=1,\
-    consumable={consume_seconds:2000000000,has_consume_particles:false,sound:"intentionally_empty",animation:"bow"},\
+    consumable={consume_seconds:2000000000,has_consume_particles:false,animation:"bow"},\
     use_effects={can_sprint:true,speed_multiplier:1f},\
     item_model="42:xltt/odm_sword",\
     item_name="O.D.M. Sword",\

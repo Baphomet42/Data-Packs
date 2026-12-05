@@ -16,6 +16,7 @@ loot replace entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents fish \
                                     "!minecraft:attack_animation":{},\
                                     "!minecraft:attribute_modifiers":{},\
                                     "!minecraft:break_sound":{},\
+                                    "!minecraft:dispense_behavior":{},\
                                     "!minecraft:enchantments":{},\
                                     "!minecraft:interact_animation":{},\
                                     "!minecraft:item_model":{},\
@@ -46,6 +47,7 @@ data modify storage 42:io data.output.components set from entity 42146f6d-d83f-4
 data remove storage 42:io data.output.components.!minecraft:attack_animation
 data remove storage 42:io data.output.components.!minecraft:attribute_modifiers
 data remove storage 42:io data.output.components.!minecraft:break_sound
+data remove storage 42:io data.output.components.!minecraft:dispense_behavior
 data remove storage 42:io data.output.components.!minecraft:enchantments
 data remove storage 42:io data.output.components.!minecraft:interact_animation
 data remove storage 42:io data.output.components.!minecraft:item_model
@@ -60,6 +62,7 @@ data remove storage 42:io data.output.components.!minecraft:use_effects
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[attack_animation={}] run data modify storage 42:io data.output.components.minecraft:attack_animation set value {}
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[attribute_modifiers=[]] run data modify storage 42:io data.output.components.minecraft:attribute_modifiers set value []
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[break_sound="minecraft:entity.item.break"] run data modify storage 42:io data.output.components.minecraft:break_sound set value "minecraft:entity.item.break"
+execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[dispense_behavior="minecraft:default"] run data modify storage 42:io data.output.components.minecraft:dispense_behavior set value "minecraft:default"
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[enchantments={}] run data modify storage 42:io data.output.components.minecraft:enchantments set value {}
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[interact_animation={}] run data modify storage 42:io data.output.components.minecraft:interact_animation set value {}
 execute if items entity 42146f6d-d83f-4161-a8c7-e97d9621731a contents *[item_model="minecraft:stone"] run data modify storage 42:io data.output.components.minecraft:item_model set value "minecraft:stone"

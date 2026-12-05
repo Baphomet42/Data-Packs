@@ -1,7 +1,7 @@
 
 ----------------------------------------------------------------
 
-# Separate but compatible datapacks for Minecraft 26.3
+# Separate but compatible datapacks for Minecraft 26.4
 
 Multiplayer-friendly and designed to work with other packs.
 Most packs are proof of concepts and not intended for existing worlds.
@@ -557,7 +557,11 @@ For datapack testing purposes only. Everything is experimental and may not be up
 
 # Changelog
 
-+ Dev branch
++ `v0.13.0+mc26.4` Major Update (12/5/2026)
+    + **IMPORTANT**
+        + The required Minecraft version has changed to 26.4
+    + **All datapacks**
+        + Supported versions: 26.4
     + **Portal**
         + Huge performance enhancements
             + MSPT dropped by over 50% for the most complex levels
