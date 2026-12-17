@@ -811,6 +811,6 @@ For datapack testing purposes only. Everything is experimental and may not be up
 
 ----------------------------------------------------------------
 
-*© 2026 BaphomethLabs*
+*© 2027 BaphomethLabs*
 
 ----------------------------------------------------------------
